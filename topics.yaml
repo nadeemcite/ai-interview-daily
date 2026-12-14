@@ -1,0 +1,364 @@
+# Ordered rotation of interview subtopics. The daily routine reads state.json:topic_index
+# and takes topics[topic_index % len(topics)]. Buckets are interleaved so consecutive days differ.
+# difficulty: easy | medium | hard
+topics:
+  - id: rag-chunk-size
+    bucket: RAG
+    subtopic: "Chunk size and overlap tradeoffs"
+    difficulty: medium
+  - id: agent-react-loop
+    bucket: AI agents and tool use
+    subtopic: "ReAct loop: reason, act, observe"
+    difficulty: easy
+  - id: eval-golden-dataset
+    bucket: Evals and LLM-as-judge
+    subtopic: "Building a golden dataset"
+    difficulty: easy
+  - id: design-support-chatbot
+    bucket: LLM system design
+    subtopic: "Design a customer-support chatbot at scale"
+    difficulty: hard
+  - id: prod-prompt-caching
+    bucket: Production gotchas
+    subtopic: "Prompt caching: what to cache and why"
+    difficulty: medium
+  - id: vec-embedding-choice
+    bucket: Embeddings and vector DBs
+    subtopic: "Choosing an embedding model"
+    difficulty: easy
+  - id: prompt-structured-output
+    bucket: Prompting and structured output
+    subtopic: "JSON mode vs schema-constrained decoding"
+    difficulty: medium
+  - id: ft-when-to-finetune
+    bucket: Fine-tuning basics
+    subtopic: "Prompting vs RAG vs fine-tuning: which first?"
+    difficulty: easy
+  - id: safe-pii-redaction
+    bucket: Safety, PII and guardrails
+    subtopic: "PII redaction before sending to an LLM"
+    difficulty: medium
+  - id: obs-langfuse-tracing
+    bucket: Observability
+    subtopic: "LangFuse traces, spans and generations"
+    difficulty: easy
+  - id: agent-tool-schema
+    bucket: AI agents and tool use
+    subtopic: "Designing good tool schemas and descriptions"
+    difficulty: medium
+  - id: eval-llm-judge-bias
+    bucket: Evals and LLM-as-judge
+    subtopic: "LLM-as-judge biases (position, verbosity, self-preference)"
+    difficulty: medium
+  - id: design-doc-qa
+    bucket: LLM system design
+    subtopic: "Design enterprise document Q&A with access control"
+    difficulty: hard
+  - id: prod-rate-limits
+    bucket: Production gotchas
+    subtopic: "Handling 429s: backoff, jitter, queues"
+    difficulty: easy
+  - id: vec-hnsw-vs-ivf
+    bucket: Embeddings and vector DBs
+    subtopic: "HNSW vs IVF indexes"
+    difficulty: hard
+  - id: prompt-few-shot
+    bucket: Prompting and structured output
+    subtopic: "Few-shot example selection"
+    difficulty: easy
+  - id: ft-lora-qlora
+    bucket: Fine-tuning basics
+    subtopic: "LoRA and QLoRA explained"
+    difficulty: medium
+  - id: safe-prompt-injection-defense
+    bucket: Safety, PII and guardrails
+    subtopic: "Defending against indirect prompt injection"
+    difficulty: hard
+  - id: obs-langgraph-state
+    bucket: Observability
+    subtopic: "LangGraph state, nodes and edges"
+    difficulty: medium
+  - id: rag-hybrid-search
+    bucket: RAG
+    subtopic: "Hybrid search: BM25 + dense vectors"
+    difficulty: medium
+  - id: eval-rag-metrics
+    bucket: Evals and LLM-as-judge
+    subtopic: "RAG metrics: faithfulness, context precision/recall"
+    difficulty: medium
+  - id: design-model-routing
+    bucket: LLM system design
+    subtopic: "Model routing: small model first, big model fallback"
+    difficulty: medium
+  - id: prod-token-cost
+    bucket: Production gotchas
+    subtopic: "Estimating and cutting token cost"
+    difficulty: easy
+  - id: vec-cosine-vs-dot
+    bucket: Embeddings and vector DBs
+    subtopic: "Cosine vs dot product vs L2"
+    difficulty: easy
+  - id: prompt-cot
+    bucket: Prompting and structured output
+    subtopic: "Chain-of-thought: when it helps and when it hurts"
+    difficulty: medium
+  - id: ft-data-quality
+    bucket: Fine-tuning basics
+    subtopic: "Fine-tuning dataset quality and size"
+    difficulty: medium
+  - id: safe-input-output-guardrails
+    bucket: Safety, PII and guardrails
+    subtopic: "Input and output guardrails layout"
+    difficulty: medium
+  - id: obs-langgraph-checkpoint
+    bucket: Observability
+    subtopic: "LangGraph checkpointers and resuming runs"
+    difficulty: hard
+  - id: rag-reranking
+    bucket: RAG
+    subtopic: "Cross-encoder reranking after retrieval"
+    difficulty: medium
+  - id: agent-error-recovery
+    bucket: AI agents and tool use
+    subtopic: "Tool failures, retries and error recovery in agents"
+    difficulty: medium
+  - id: design-async-pipeline
+    bucket: LLM system design
+    subtopic: "Async batch pipeline for LLM document processing"
+    difficulty: medium
+  - id: prod-latency-ttft
+    bucket: Production gotchas
+    subtopic: "Latency: TTFT vs total time and how to cut both"
+    difficulty: medium
+  - id: vec-pgvector-vs-dedicated
+    bucket: Embeddings and vector DBs
+    subtopic: "pgvector vs a dedicated vector DB"
+    difficulty: medium
+  - id: prompt-injection-basics
+    bucket: Prompting and structured output
+    subtopic: "System vs user prompts and prompt injection basics"
+    difficulty: easy
+  - id: ft-catastrophic-forgetting
+    bucket: Fine-tuning basics
+    subtopic: "Catastrophic forgetting and mitigation"
+    difficulty: hard
+  - id: safe-jailbreaks
+    bucket: Safety, PII and guardrails
+    subtopic: "Jailbreaks and red-teaming basics"
+    difficulty: medium
+  - id: obs-token-cost-tracking
+    bucket: Observability
+    subtopic: "Tracking cost per user/feature"
+    difficulty: medium
+  - id: rag-query-rewriting
+    bucket: RAG
+    subtopic: "Query rewriting and HyDE"
+    difficulty: medium
+  - id: agent-memory
+    bucket: AI agents and tool use
+    subtopic: "Short-term vs long-term agent memory"
+    difficulty: medium
+  - id: eval-offline-vs-online
+    bucket: Evals and LLM-as-judge
+    subtopic: "Offline vs online evals"
+    difficulty: easy
+  - id: prod-semantic-cache
+    bucket: Production gotchas
+    subtopic: "Semantic caching and its failure modes"
+    difficulty: hard
+  - id: vec-reindexing
+    bucket: Embeddings and vector DBs
+    subtopic: "Re-embedding when you change the model"
+    difficulty: medium
+  - id: prompt-pydantic-validation
+    bucket: Prompting and structured output
+    subtopic: "Pydantic validation and retry on bad JSON"
+    difficulty: medium
+  - id: ft-sft-vs-dpo
+    bucket: Fine-tuning basics
+    subtopic: "SFT vs preference tuning (DPO)"
+    difficulty: hard
+  - id: safe-data-retention
+    bucket: Safety, PII and guardrails
+    subtopic: "Data retention and provider privacy settings"
+    difficulty: easy
+  - id: obs-feedback-scores
+    bucket: Observability
+    subtopic: "Attaching user feedback and scores to traces"
+    difficulty: medium
+  - id: rag-hallucination-grounding
+    bucket: RAG
+    subtopic: "Reducing hallucination with grounding and citations"
+    difficulty: easy
+  - id: agent-planning
+    bucket: AI agents and tool use
+    subtopic: "Plan-and-execute vs ReAct"
+    difficulty: medium
+  - id: eval-regression-ci
+    bucket: Evals and LLM-as-judge
+    subtopic: "Eval regression tests in CI"
+    difficulty: medium
+  - id: design-streaming-ux
+    bucket: LLM system design
+    subtopic: "Streaming responses end to end (SSE)"
+    difficulty: easy
+  - id: vec-quantization
+    bucket: Embeddings and vector DBs
+    subtopic: "Vector quantization and recall tradeoff"
+    difficulty: hard
+  - id: prompt-versioning
+    bucket: Prompting and structured output
+    subtopic: "Prompt versioning and rollout"
+    difficulty: medium
+  - id: ft-distillation
+    bucket: Fine-tuning basics
+    subtopic: "Distilling a big model into a small one"
+    difficulty: medium
+  - id: safe-tool-permissions
+    bucket: Safety, PII and guardrails
+    subtopic: "Least-privilege tool permissions for agents"
+    difficulty: medium
+  - id: obs-debug-bad-answer
+    bucket: Observability
+    subtopic: "Debugging a bad answer from a trace"
+    difficulty: medium
+  - id: rag-metadata-filtering
+    bucket: RAG
+    subtopic: "Metadata filtering and multi-tenant retrieval"
+    difficulty: medium
+  - id: agent-multi-agent
+    bucket: AI agents and tool use
+    subtopic: "Multi-agent orchestration: when it is worth it"
+    difficulty: hard
+  - id: eval-pairwise-vs-pointwise
+    bucket: Evals and LLM-as-judge
+    subtopic: "Pairwise vs pointwise judging"
+    difficulty: medium
+  - id: design-multi-tenant
+    bucket: LLM system design
+    subtopic: "Multi-tenant LLM platform isolation"
+    difficulty: hard
+  - id: prod-timeouts-retries
+    bucket: Production gotchas
+    subtopic: "Timeouts, retries and idempotency"
+    difficulty: medium
+  - id: prompt-temperature
+    bucket: Prompting and structured output
+    subtopic: "Temperature, top_p and determinism"
+    difficulty: easy
+  - id: ft-eval-before-after
+    bucket: Fine-tuning basics
+    subtopic: "Evaluating a fine-tune against the base model"
+    difficulty: medium
+  - id: safe-toxicity-moderation
+    bucket: Safety, PII and guardrails
+    subtopic: "Moderation APIs and false positives"
+    difficulty: easy
+  - id: obs-sampling-pii
+    bucket: Observability
+    subtopic: "Trace sampling and PII in logs"
+    difficulty: medium
+  - id: rag-parent-document
+    bucket: RAG
+    subtopic: "Parent-document / small-to-big retrieval"
+    difficulty: hard
+  - id: agent-loop-limits
+    bucket: AI agents and tool use
+    subtopic: "Infinite loops, step budgets and stop conditions"
+    difficulty: easy
+  - id: eval-agent-trajectory
+    bucket: Evals and LLM-as-judge
+    subtopic: "Evaluating agent trajectories, not just final answers"
+    difficulty: hard
+  - id: design-fallback-providers
+    bucket: LLM system design
+    subtopic: "Multi-provider fallback and gateway"
+    difficulty: medium
+  - id: prod-model-deprecation
+    bucket: Production gotchas
+    subtopic: "Model version pinning and deprecation"
+    difficulty: easy
+  - id: vec-dimension-tradeoff
+    bucket: Embeddings and vector DBs
+    subtopic: "Embedding dimensions and Matryoshka truncation"
+    difficulty: medium
+  - id: ft-format-vs-knowledge
+    bucket: Fine-tuning basics
+    subtopic: "Fine-tuning for format vs for knowledge"
+    difficulty: easy
+  - id: safe-secrets-leak
+    bucket: Safety, PII and guardrails
+    subtopic: "Preventing secrets leaking via prompts and logs"
+    difficulty: medium
+  - id: obs-langgraph-streaming
+    bucket: Observability
+    subtopic: "LangGraph streaming modes"
+    difficulty: medium
+  - id: rag-vs-long-context
+    bucket: RAG
+    subtopic: "RAG vs long-context windows"
+    difficulty: easy
+  - id: agent-human-in-loop
+    bucket: AI agents and tool use
+    subtopic: "Human-in-the-loop approvals for risky tools"
+    difficulty: medium
+  - id: eval-judge-calibration
+    bucket: Evals and LLM-as-judge
+    subtopic: "Calibrating a judge against human labels"
+    difficulty: hard
+  - id: design-code-assistant
+    bucket: LLM system design
+    subtopic: "Design a code-review assistant"
+    difficulty: hard
+  - id: prod-batch-api
+    bucket: Production gotchas
+    subtopic: "Batch APIs for cheap offline workloads"
+    difficulty: easy
+  - id: vec-ann-recall
+    bucket: Embeddings and vector DBs
+    subtopic: "Approximate NN: recall vs latency tuning"
+    difficulty: hard
+  - id: prompt-tool-vs-json
+    bucket: Prompting and structured output
+    subtopic: "Function calling vs plain JSON output"
+    difficulty: medium
+  - id: safe-rag-acl
+    bucket: Safety, PII and guardrails
+    subtopic: "Access control leaks in RAG"
+    difficulty: hard
+  - id: obs-drift-alerts
+    bucket: Observability
+    subtopic: "Quality drift monitoring and alerts"
+    difficulty: hard
+  - id: rag-graphrag
+    bucket: RAG
+    subtopic: "GraphRAG vs vanilla RAG"
+    difficulty: hard
+  - id: agent-mcp
+    bucket: AI agents and tool use
+    subtopic: "Model Context Protocol (MCP) basics"
+    difficulty: easy
+  - id: eval-synthetic-data
+    bucket: Evals and LLM-as-judge
+    subtopic: "Synthetic test data generation and its pitfalls"
+    difficulty: medium
+  - id: design-conversation-state
+    bucket: LLM system design
+    subtopic: "Conversation state storage and context trimming"
+    difficulty: medium
+  - id: prod-context-overflow
+    bucket: Production gotchas
+    subtopic: "Context window overflow and truncation strategies"
+    difficulty: medium
+  - id: vec-multilingual-hinglish
+    bucket: Embeddings and vector DBs
+    subtopic: "Embeddings for Hinglish / code-mixed text"
+    difficulty: medium
+  - id: prompt-long-prompts
+    bucket: Prompting and structured output
+    subtopic: "Organising very long prompts (lost in the middle)"
+    difficulty: hard
+  - id: ft-cost-hosting
+    bucket: Fine-tuning basics
+    subtopic: "Cost of hosting a fine-tuned model"
+    difficulty: medium

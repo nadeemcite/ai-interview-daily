@@ -1,0 +1,40 @@
+# ai-interview-daily
+
+**Hinglish:** Roz ek AI-engineer interview ka sawaal. Main chat mein jawab deta hoon, phir mera jawab + feedback yahan commit hota hai. Ek din, ek concept: RAG, agents, evals, system design, production gotchas aur bahut kuch.
+
+**English:** A daily AI-engineer interview question series in Hinglish. Every day one question is asked in chat, I answer it, and my answer plus feedback are committed here. Sundays are 5-question mock rounds.
+
+## How it works
+
+1. A daily routine picks the next topic from [`topics.yaml`](topics.yaml) using `topic_index` in [`state.json`](state.json) and asks one question.
+2. It creates `questions/YYYY/MM-DD-<slug>.md` from [`templates/question.md`](templates/question.md) with `status: asked`.
+3. Nadeem answers in chat. The routine fills `## Nadeem ka jawab` and `## Feedback` and sets `status` to `answered` (or `missed` if skipped), then updates `state.json`.
+4. On Sundays a mock round is written to `mocks/YYYY-MM-DD.md` ([`templates/mock.md`](templates/mock.md)): 5 short questions from that week's topics plus a score.
+5. `python scripts/update_index.py` regenerates the index below from the front matter of every question file.
+6. `python scripts/check.py` validates all files; CI runs it plus the tests on every push and pull request.
+
+### Question file format
+
+Each file has YAML front matter (`day`, `date`, `topic_id`, `bucket`, `subtopic`, `difficulty`, `status`) and these sections, in this exact order:
+`Sawaal`, `Hint`, `Model answer`, `Analogy`, `Diagram` (mermaid), `Code` (runnable Python), `Interview me kaise bolein`, `Nadeem ka jawab`, `Feedback`.
+See [`examples/sample-question.md`](examples/sample-question.md).
+
+### Local setup
+
+```bash
+pip install -r requirements-dev.txt
+python scripts/check.py
+python scripts/update_index.py
+pytest
+```
+
+## Index
+
+<!-- INDEX:START -->
+| Day | Date | Topic | Question | Status |
+|---|---|---|---|---|
+<!-- INDEX:END -->
+
+## License
+
+[MIT](LICENSE)
