@@ -33,6 +33,7 @@ pytest
 <!-- INDEX:START -->
 | Day | Date | Topic | Question | Status |
 |---|---|---|---|---|
+| 1 | 2026-12-15 | Chunk size and overlap tradeoffs | [Tumhare company ke 500-page policy PDFs pe RAG chatbot bana hai, lekin users bol rahe hain ki answers adhoore…](questions/2026/12-15-rag-chunk-size.md) | asked |
 <!-- INDEX:END -->
 
 ## License
