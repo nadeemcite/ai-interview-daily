@@ -5,7 +5,7 @@ topic_id: rag-chunk-size
 bucket: RAG
 subtopic: Chunk size and overlap tradeoffs
 difficulty: medium
-status: asked
+status: missed
 ---
 
 ## Sawaal
