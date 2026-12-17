@@ -33,7 +33,8 @@ pytest
 <!-- INDEX:START -->
 | Day | Date | Topic | Question | Status |
 |---|---|---|---|---|
-| 2 | 2026-12-16 | ReAct loop: reason, act, observe | [Tum ek AI agent bana rahe ho jo "Mera order #4521 kahan hai, aur kya main ise return kar sakta hoon?" jaise s…](questions/2026/12-16-agent-react-loop.md) | asked |
+| 3 | 2026-12-17 | Building a golden dataset | [Tumne ek RAG chatbot banaya hai jo HR policy documents pe sawaalon ka jawab deta hai. Har prompt change ke ba…](questions/2026/12-17-eval-golden-dataset.md) | asked |
+| 2 | 2026-12-16 | ReAct loop: reason, act, observe | [Tum ek AI agent bana rahe ho jo "Mera order #4521 kahan hai, aur kya main ise return kar sakta hoon?" jaise s…](questions/2026/12-16-agent-react-loop.md) | missed |
 | 1 | 2026-12-15 | Chunk size and overlap tradeoffs | [Tumhare company ke 500-page policy PDFs pe RAG chatbot bana hai, lekin users bol rahe hain ki answers adhoore…](questions/2026/12-15-rag-chunk-size.md) | missed |
 <!-- INDEX:END -->
 

@@ -5,7 +5,7 @@ topic_id: agent-react-loop
 bucket: AI agents and tool use
 subtopic: "ReAct loop: reason, act, observe"
 difficulty: easy
-status: asked
+status: missed
 ---
 
 ## Sawaal
