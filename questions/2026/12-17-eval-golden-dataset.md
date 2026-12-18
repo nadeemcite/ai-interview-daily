@@ -5,7 +5,7 @@ topic_id: eval-golden-dataset
 bucket: Evals and LLM-as-judge
 subtopic: "Building a golden dataset"
 difficulty: easy
-status: asked
+status: missed
 ---
 
 ## Sawaal
