@@ -33,7 +33,8 @@ pytest
 <!-- INDEX:START -->
 | Day | Date | Topic | Question | Status |
 |---|---|---|---|---|
-| 4 | 2026-12-18 | Design a customer-support chatbot at scale | [Ek badi e-commerce company tumse kehti hai: "Hamare liye ek customer-support chatbot design karo jo roz lakho…](questions/2026/12-18-design-support-chatbot.md) | asked |
+| 5 | 2026-12-19 | Prompt caching: what to cache and why | [Tumhara RAG chatbot har request pe lagbhag 6,000 tokens ka input bhejta hai: ek lamba system prompt, tool def…](questions/2026/12-19-prod-prompt-caching.md) | asked |
+| 4 | 2026-12-18 | Design a customer-support chatbot at scale | [Ek badi e-commerce company tumse kehti hai: "Hamare liye ek customer-support chatbot design karo jo roz lakho…](questions/2026/12-18-design-support-chatbot.md) | missed |
 | 3 | 2026-12-17 | Building a golden dataset | [Tumne ek RAG chatbot banaya hai jo HR policy documents pe sawaalon ka jawab deta hai. Har prompt change ke ba…](questions/2026/12-17-eval-golden-dataset.md) | missed |
 | 2 | 2026-12-16 | ReAct loop: reason, act, observe | [Tum ek AI agent bana rahe ho jo "Mera order #4521 kahan hai, aur kya main ise return kar sakta hoon?" jaise s…](questions/2026/12-16-agent-react-loop.md) | missed |
 | 1 | 2026-12-15 | Chunk size and overlap tradeoffs | [Tumhare company ke 500-page policy PDFs pe RAG chatbot bana hai, lekin users bol rahe hain ki answers adhoore…](questions/2026/12-15-rag-chunk-size.md) | missed |

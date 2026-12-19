@@ -5,7 +5,7 @@ topic_id: design-support-chatbot
 bucket: LLM system design
 subtopic: "Design a customer-support chatbot at scale"
 difficulty: hard
-status: asked
+status: missed
 ---
 
 ## Sawaal
